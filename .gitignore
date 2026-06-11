@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local Telemetry Data Logs (optional to keep clean)
+data/vehicle_control.json
+outputs/location_log.csv
+outputs/vehicle_report.pdf
